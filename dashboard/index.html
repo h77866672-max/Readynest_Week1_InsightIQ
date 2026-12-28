@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f7fb">
+  <title>InsightIQ | Sales analytics</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="InsightIQ home">
+        <span class="brand-mark">IQ</span>
+        <span class="brand-copy"><strong>Insight<span>IQ</span></strong><small>SALES INTELLIGENCE</small></span>
+      </a>
+      <div class="topbar-meta">
+        <span class="period-tag"><span class="status-dot"></span> GLOBAL SUPERSTORE · 2011–2015</span>
+        <span class="avatar" aria-hidden="true">IQ</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro">
+        <div>
+          <p class="eyebrow">OVERVIEW <span>/</span> PERFORMANCE</p>
+          <h1>Sales overview</h1>
+          <p class="intro-copy">A clear view of sales, profit and customer performance across your business.</p>
+        </div>
+        <div class="data-status" id="data-status" role="status" aria-live="polite">
+          <span class="status-spinner" aria-hidden="true"></span>
+          <span>Loading dataset…</span>
+        </div>
+      </section>
+
+      <section class="filter-bar" aria-label="Dashboard filters">
+        <div class="filter-heading"><span class="filter-icon" aria-hidden="true">☷</span> Filters</div>
+        <label class="filter-control">Year
+          <select id="year-filter" disabled><option value="">All years</option></select>
+        </label>
+        <label class="filter-control">Segment
+          <select id="segment-filter" disabled><option value="">All segments</option></select>
+        </label>
+        <label class="filter-control">Region
+          <select id="region-filter" disabled><option value="">All regions</option></select>
+        </label>
+        <label class="filter-control">Category
+          <select id="category-filter" disabled><option value="">All categories</option></select>
+        </label>
+        <button class="reset-button" id="reset-filters" type="button" disabled>Reset filters</button>
+      </section>
+
+      <section class="kpi-grid" aria-label="Key performance indicators">
+        <article class="kpi-card accent-blue">
+          <div class="kpi-top"><span class="kpi-icon icon-sales" aria-hidden="true">$</span><span class="kpi-label">TOTAL SALES</span><span class="kpi-note">Revenue</span></div>
+          <strong class="kpi-value" id="kpi-sales">—</strong>
+          <span class="kpi-foot">Across all order lines</span>
+        </article>
+        <article class="kpi-card accent-teal">
+          <div class="kpi-top"><span class="kpi-icon icon-profit" aria-hidden="true">↗</span><span class="kpi-label">NET PROFIT</span><span class="kpi-note">After costs</span></div>
+          <strong class="kpi-value" id="kpi-profit">—</strong>
+          <span class="kpi-foot"><span id="kpi-margin">—</span> profit margin</span>
+        </article>
+        <article class="kpi-card accent-violet">
+          <div class="kpi-top"><span class="kpi-icon icon-orders" aria-hidden="true">▤</span><span class="kpi-label">UNIQUE ORDERS</span><span class="kpi-note">Order count</span></div>
+          <strong class="kpi-value" id="kpi-orders">—</strong>
+          <span class="kpi-foot">Distinct order references</span>
+        </article>
+        <article class="kpi-card accent-orange">
+          <div class="kpi-top"><span class="kpi-icon icon-customers" aria-hidden="true">◎</span><span class="kpi-label">CUSTOMERS</span><span class="kpi-note">Reach</span></div>
+          <strong class="kpi-value" id="kpi-customers">—</strong>
+          <span class="kpi-foot"><span id="kpi-quantity">—</span> units sold</span>
+        </article>
+      </section>
+
+      <section class="chart-grid chart-grid-primary">
+        <article class="panel trend-panel">
+          <div class="panel-heading">
+            <div><p class="panel-kicker">REVENUE</p><h2>Sales over time</h2></div>
+            <span class="chart-legend"><i class="legend-dot blue"></i> Sales</span>
+          </div>
+          <p class="panel-description">Monthly sales performance</p>
+          <div class="chart-canvas trend-canvas" id="trend-chart" aria-label="Monthly sales chart"></div>
+        </article>
+
+        <article class="panel segment-panel">
+          <div class="panel-heading">
+            <div><p class="panel-kicker">CUSTOMER MIX</p><h2>Sales by segment</h2></div>
+            <button class="more-button" type="button" aria-label="Sales by segment details" title="Sales by customer segment">···</button>
+          </div>
+          <p class="panel-description">Revenue contribution by customer type</p>
+          <div class="donut-wrap">
+            <div class="donut-chart" id="segment-donut" role="img" aria-label="Sales share by segment">
+              <div class="donut-hole"><strong id="segment-total">—</strong><span>total sales</span></div>
+            </div>
+          </div>
+          <div class="segment-legend" id="segment-legend"></div>
+        </article>
+      </section>
+
+      <section class="chart-grid chart-grid-secondary">
+        <article class="panel">
+          <div class="panel-heading">
+            <div><p class="panel-kicker">PRODUCTS</p><h2>Sales by category</h2></div>
+            <span class="small-tag">Revenue</span>
+          </div>
+          <p class="panel-description">Which product groups drive sales</p>
+          <div class="bar-list" id="category-chart"></div>
+        </article>
+        <article class="panel">
+          <div class="panel-heading">
+            <div><p class="panel-kicker">GEOGRAPHY</p><h2>Profit by region</h2></div>
+            <span class="small-tag">Net profit</span>
+          </div>
+          <p class="panel-description">Regional contribution to profitability</p>
+          <div class="bar-list region-list" id="region-chart"></div>
+        </article>
+        <article class="panel discount-panel">
+          <div class="panel-heading">
+            <div><p class="panel-kicker">PRICING</p><h2>Profit by discount</h2></div>
+            <span class="small-tag">Net profit</span>
+          </div>
+          <p class="panel-description">How discount levels relate to profit</p>
+          <div class="discount-chart" id="discount-chart"></div>
+          <div class="discount-axis"><span>Lower profit</span><span>Higher profit</span></div>
+        </article>
+      </section>
+
+      <section class="panel products-panel">
+        <div class="panel-heading">
+          <div><p class="panel-kicker">BEST SELLERS</p><h2>Top products</h2></div>
+          <span class="small-tag">Ranked by sales</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col">PRODUCT</th><th scope="col">CATEGORY</th><th scope="col">ORDERS</th><th scope="col">SALES</th><th scope="col">PROFIT</th></tr></thead>
+            <tbody id="products-table"><tr><td class="table-empty" colspan="5">Loading dataset…</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <span>InsightIQ <span class="footer-separator">·</span> Global Superstore analytics</span>
+        <span id="record-count">Preparing data…</span>
+      </footer>
+    </main>
+  </div>
+
+  <input id="csv-file" type="file" accept=".csv,text/csv" hidden>
+  <div class="toast" id="toast" role="alert" hidden></div>
+</body>
+</html>
