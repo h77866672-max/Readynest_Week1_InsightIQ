@@ -12,6 +12,11 @@ python -m http.server 8000
 
 Then open `http://localhost:8000/deploy/`.
 
+The deployed dashboard is available at
+https://readynest-week1-insightiq.onrender.com/. Its country sales choropleth
+uses precomputed `Country`/`Sales` totals from the cleaned dataset; hover over
+a country to see its sales.
+
 For Render, create a **Static Site** from this repository's `main` branch and
 set **Root Directory** to `deploy`, leave **Build Command** blank, and set
 **Publish Directory** to `.`. The country map is an interactive choropleth

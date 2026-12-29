@@ -2,7 +2,7 @@ InsightIQ – Project Planning Document
 
 Project Title: InsightIQ – Business Intelligence & Sales Analytics Platform
 Dataset: Global Superstore (2011–2015)
-Technology Stack: Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook, Microsoft Power BI, Git and GitHub.
+Technology Stack: Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook, Microsoft Power BI, HTML, CSS, JavaScript, Plotly.js, Render, Git and GitHub.
 
 1. Problem Statement
 
@@ -14,7 +14,8 @@ Businesses generate large amounts of sales data but often struggle to identify m
 - Identify top-performing product categories and regions.
 - Understand the relationship between discounts and profitability.
 - Examine monthly sales trends.
-- Develop an interactive Power BI dashboard.
+- Develop a Power BI dashboard and a browser-based sales dashboard.
+- Visualize sales by country using an interactive choropleth map.
 - Present actionable business insights.
 
 3. Dataset
@@ -31,6 +32,9 @@ Pandas and NumPy      | Data cleaning and manipulation
 Matplotlib            | Exploratory data analysis
 Jupyter Notebook      | Analysis environment
 Microsoft Power BI    | Interactive dashboard
+HTML, CSS, JavaScript | Browser-based dashboard
+Plotly.js             | Interactive country sales choropleth
+Render                | Static dashboard hosting
 Git and GitHub        | Version control and project submission
 
 5. Key Business Questions
@@ -57,7 +61,7 @@ Phase 1| Project planning and dataset selection
 Phase 2| Data loading, cleaning and validation
 Phase 3| Descriptive statistics and EDA
 Phase 4| Bivariate analysis and business insights
-Phase 5| Power BI dashboard development
+Phase 5| Power BI and browser dashboard development
 Phase 6| Report preparation and GitHub submission
 
 8. Expected Deliverables
@@ -68,9 +72,10 @@ Phase 6| Report preparation and GitHub submission
 - Python analysis notebook
 - Exploratory analysis and visualizations
 - Interactive Power BI dashboard
+- Browser-based dashboard with a country sales choropleth
 - Final project report
 - GitHub repository containing the complete project
 
 9. Expected Outcome
 
-InsightIQ will provide a structured analysis of Global Superstore sales data and an interactive dashboard to help users understand sales performance, profitability, regional contribution and discount-related trends.
+InsightIQ provides a structured analysis of Global Superstore sales data. The browser dashboard includes a country-level choropleth shaded by sales aggregated from the cleaned dataset (147 countries; total sales $12,642,501.91). Other browser-dashboard metrics and charts are illustrative, and its filter controls are not connected to the dataset. The Power BI dashboard remains a separate deliverable.

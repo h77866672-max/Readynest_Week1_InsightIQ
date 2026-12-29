@@ -1,7 +1,7 @@
 InsightIQ – Data Dictionary
 
 Dataset: Global Superstore (2011–2015)
-Cleaned Dataset: "insightiq_cleaned.csv"
+Cleaned Dataset: "data/cleaned/superstore_cleaned.csv"
 Total Records: 51,290
 Total Columns: 26
 
@@ -51,7 +51,16 @@ Discount Band: Created by grouping discount values into the following ranges:
 - 61–70%
 - 71–90%
 
-3. Data Quality Notes
+3. Dashboard Map Summary
+
+The browser dashboard's Sales by Country choropleth groups cleaned dataset rows
+by Country and sums Sales. Countries are shaded by aggregated sales, and
+hovering over a country displays its sales value. The map covers 147 countries
+and its totals reconcile to $12,642,501.91. These precomputed aggregates are
+stored in `deploy/country_sales.json`; the map is not connected to the
+dashboard filters.
+
+4. Data Quality Notes
 
 - Total records: 51,290.
 - Original columns: 24.
@@ -61,6 +70,6 @@ Discount Band: Created by grouping discount values into the following ranges:
 - Order Date and Ship Date were converted to datetime format.
 - Postal Code missing values were retained rather than replaced with zero.
 
-4. Purpose
+5. Purpose
 
 This data dictionary describes the columns, data types and derived features used in the InsightIQ Business Intelligence & Sales Analytics Platform. It supports understanding, cleaning, analysis and dashboard development.
