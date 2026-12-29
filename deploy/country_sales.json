@@ -1,0 +1,590 @@
+[
+  {
+    "country": "Afghanistan",
+    "sales": 21673.32
+  },
+  {
+    "country": "Albania",
+    "sales": 3888.12
+  },
+  {
+    "country": "Algeria",
+    "sales": 36091.59
+  },
+  {
+    "country": "Angola",
+    "sales": 25554
+  },
+  {
+    "country": "Argentina",
+    "sales": 57511.78
+  },
+  {
+    "country": "Armenia",
+    "sales": 156.75
+  },
+  {
+    "country": "Australia",
+    "sales": 925235.85
+  },
+  {
+    "country": "Austria",
+    "sales": 92539.05
+  },
+  {
+    "country": "Azerbaijan",
+    "sales": 5631.51
+  },
+  {
+    "country": "Bahrain",
+    "sales": 669.18
+  },
+  {
+    "country": "Bangladesh",
+    "sales": 78256.47
+  },
+  {
+    "country": "Barbados",
+    "sales": 7174.27
+  },
+  {
+    "country": "Belarus",
+    "sales": 13386.09
+  },
+  {
+    "country": "Belgium",
+    "sales": 49226.7
+  },
+  {
+    "country": "Benin",
+    "sales": 6212.07
+  },
+  {
+    "country": "Bolivia",
+    "sales": 11588.97
+  },
+  {
+    "country": "Bosnia and Herzegovina",
+    "sales": 2599.26
+  },
+  {
+    "country": "Brazil",
+    "sales": 361106.42
+  },
+  {
+    "country": "Bulgaria",
+    "sales": 15557.64
+  },
+  {
+    "country": "Burundi",
+    "sales": 267.72
+  },
+  {
+    "country": "Cambodia",
+    "sales": 17476.02
+  },
+  {
+    "country": "Cameroon",
+    "sales": 22349.37
+  },
+  {
+    "country": "Canada",
+    "sales": 66928.17
+  },
+  {
+    "country": "Central African Republic",
+    "sales": 2377.56
+  },
+  {
+    "country": "Chad",
+    "sales": 1317.03
+  },
+  {
+    "country": "Chile",
+    "sales": 35447.07
+  },
+  {
+    "country": "China",
+    "sales": 700562.03
+  },
+  {
+    "country": "Colombia",
+    "sales": 81502.53
+  },
+  {
+    "country": "Cote d'Ivoire",
+    "sales": 25618.17
+  },
+  {
+    "country": "Croatia",
+    "sales": 4461.18
+  },
+  {
+    "country": "Cuba",
+    "sales": 158854.94
+  },
+  {
+    "country": "Czech Republic",
+    "sales": 9573.93
+  },
+  {
+    "country": "Democratic Republic of the Congo",
+    "sales": 87416.58
+  },
+  {
+    "country": "Denmark",
+    "sales": 8638.05
+  },
+  {
+    "country": "Djibouti",
+    "sales": 2392.95
+  },
+  {
+    "country": "Dominican Republic",
+    "sales": 126140.58
+  },
+  {
+    "country": "Ecuador",
+    "sales": 13342.98
+  },
+  {
+    "country": "Egypt",
+    "sales": 84139.32
+  },
+  {
+    "country": "El Salvador",
+    "sales": 177554.9
+  },
+  {
+    "country": "Equatorial Guinea",
+    "sales": 150.51
+  },
+  {
+    "country": "Eritrea",
+    "sales": 187.74
+  },
+  {
+    "country": "Estonia",
+    "sales": 4479.84
+  },
+  {
+    "country": "Ethiopia",
+    "sales": 850.62
+  },
+  {
+    "country": "Finland",
+    "sales": 20704.35
+  },
+  {
+    "country": "France",
+    "sales": 858931.08
+  },
+  {
+    "country": "Gabon",
+    "sales": 1751.73
+  },
+  {
+    "country": "Georgia",
+    "sales": 5427.42
+  },
+  {
+    "country": "Germany",
+    "sales": 628840.03
+  },
+  {
+    "country": "Ghana",
+    "sales": 23272.26
+  },
+  {
+    "country": "Guadeloupe",
+    "sales": 1461.64
+  },
+  {
+    "country": "Guatemala",
+    "sales": 131602.47
+  },
+  {
+    "country": "Guinea",
+    "sales": 3498.27
+  },
+  {
+    "country": "Guinea-Bissau",
+    "sales": 2065.44
+  },
+  {
+    "country": "Haiti",
+    "sales": 11038.33
+  },
+  {
+    "country": "Honduras",
+    "sales": 90125.65
+  },
+  {
+    "country": "Hong Kong",
+    "sales": 6147
+  },
+  {
+    "country": "Hungary",
+    "sales": 14254.05
+  },
+  {
+    "country": "India",
+    "sales": 589650.1
+  },
+  {
+    "country": "Indonesia",
+    "sales": 404887.5
+  },
+  {
+    "country": "Iran",
+    "sales": 113746.11
+  },
+  {
+    "country": "Iraq",
+    "sales": 70714.8
+  },
+  {
+    "country": "Ireland",
+    "sales": 16639.51
+  },
+  {
+    "country": "Israel",
+    "sales": 19294.08
+  },
+  {
+    "country": "Italy",
+    "sales": 289709.66
+  },
+  {
+    "country": "Jamaica",
+    "sales": 6761.79
+  },
+  {
+    "country": "Japan",
+    "sales": 100787.52
+  },
+  {
+    "country": "Jordan",
+    "sales": 7326.15
+  },
+  {
+    "country": "Kazakhstan",
+    "sales": 4605.44
+  },
+  {
+    "country": "Kenya",
+    "sales": 17573.13
+  },
+  {
+    "country": "Kyrgyzstan",
+    "sales": 5106.3
+  },
+  {
+    "country": "Lebanon",
+    "sales": 2796.66
+  },
+  {
+    "country": "Lesotho",
+    "sales": 6711.99
+  },
+  {
+    "country": "Liberia",
+    "sales": 3560.88
+  },
+  {
+    "country": "Libya",
+    "sales": 7808.4
+  },
+  {
+    "country": "Lithuania",
+    "sales": 6724.33
+  },
+  {
+    "country": "Macedonia",
+    "sales": 209.64
+  },
+  {
+    "country": "Madagascar",
+    "sales": 12617.55
+  },
+  {
+    "country": "Malaysia",
+    "sales": 61362.21
+  },
+  {
+    "country": "Mali",
+    "sales": 8914.47
+  },
+  {
+    "country": "Martinique",
+    "sales": 5968.15
+  },
+  {
+    "country": "Mauritania",
+    "sales": 4020.93
+  },
+  {
+    "country": "Mexico",
+    "sales": 622590.62
+  },
+  {
+    "country": "Moldova",
+    "sales": 5139.93
+  },
+  {
+    "country": "Mongolia",
+    "sales": 6789.84
+  },
+  {
+    "country": "Montenegro",
+    "sales": 4004.37
+  },
+  {
+    "country": "Morocco",
+    "sales": 87077.94
+  },
+  {
+    "country": "Mozambique",
+    "sales": 21302.88
+  },
+  {
+    "country": "Myanmar (Burma)",
+    "sales": 34138.87
+  },
+  {
+    "country": "Namibia",
+    "sales": 2899.47
+  },
+  {
+    "country": "Nepal",
+    "sales": 3522.24
+  },
+  {
+    "country": "Netherlands",
+    "sales": 77514.95
+  },
+  {
+    "country": "New Zealand",
+    "sales": 172020.62
+  },
+  {
+    "country": "Nicaragua",
+    "sales": 149687.06
+  },
+  {
+    "country": "Niger",
+    "sales": 6922.98
+  },
+  {
+    "country": "Nigeria",
+    "sales": 54350.35
+  },
+  {
+    "country": "Norway",
+    "sales": 20525.37
+  },
+  {
+    "country": "Pakistan",
+    "sales": 58872.61
+  },
+  {
+    "country": "Panama",
+    "sales": 51539.93
+  },
+  {
+    "country": "Papua New Guinea",
+    "sales": 2928.14
+  },
+  {
+    "country": "Paraguay",
+    "sales": 2590.37
+  },
+  {
+    "country": "Peru",
+    "sales": 17833.18
+  },
+  {
+    "country": "Philippines",
+    "sales": 183420.17
+  },
+  {
+    "country": "Poland",
+    "sales": 44228.85
+  },
+  {
+    "country": "Portugal",
+    "sales": 15105.12
+  },
+  {
+    "country": "Qatar",
+    "sales": 6049.8
+  },
+  {
+    "country": "Republic of the Congo",
+    "sales": 2713.23
+  },
+  {
+    "country": "Romania",
+    "sales": 37256.58
+  },
+  {
+    "country": "Russia",
+    "sales": 82913.88
+  },
+  {
+    "country": "Rwanda",
+    "sales": 5194.08
+  },
+  {
+    "country": "Saudi Arabia",
+    "sales": 82012.2
+  },
+  {
+    "country": "Senegal",
+    "sales": 28848.9
+  },
+  {
+    "country": "Sierra Leone",
+    "sales": 2447.67
+  },
+  {
+    "country": "Singapore",
+    "sales": 40286.25
+  },
+  {
+    "country": "Slovakia",
+    "sales": 865.32
+  },
+  {
+    "country": "Slovenia",
+    "sales": 1469.94
+  },
+  {
+    "country": "Somalia",
+    "sales": 8185.05
+  },
+  {
+    "country": "South Africa",
+    "sales": 95292.27
+  },
+  {
+    "country": "South Korea",
+    "sales": 33125.38
+  },
+  {
+    "country": "South Sudan",
+    "sales": 1045.62
+  },
+  {
+    "country": "Spain",
+    "sales": 287146.68
+  },
+  {
+    "country": "Sri Lanka",
+    "sales": 851.82
+  },
+  {
+    "country": "Sudan",
+    "sales": 16338.57
+  },
+  {
+    "country": "Swaziland",
+    "sales": 288.03
+  },
+  {
+    "country": "Sweden",
+    "sales": 30491.4
+  },
+  {
+    "country": "Switzerland",
+    "sales": 24877.86
+  },
+  {
+    "country": "Syria",
+    "sales": 5310.63
+  },
+  {
+    "country": "Taiwan",
+    "sales": 7647.63
+  },
+  {
+    "country": "Tajikistan",
+    "sales": 242.78
+  },
+  {
+    "country": "Tanzania",
+    "sales": 26816.14
+  },
+  {
+    "country": "Thailand",
+    "sales": 77051.96
+  },
+  {
+    "country": "Togo",
+    "sales": 4146.42
+  },
+  {
+    "country": "Trinidad and Tobago",
+    "sales": 6881.16
+  },
+  {
+    "country": "Tunisia",
+    "sales": 1760.79
+  },
+  {
+    "country": "Turkey",
+    "sales": 108507.95
+  },
+  {
+    "country": "Turkmenistan",
+    "sales": 2027.06
+  },
+  {
+    "country": "Uganda",
+    "sales": 1621.94
+  },
+  {
+    "country": "Ukraine",
+    "sales": 86857.17
+  },
+  {
+    "country": "United Arab Emirates",
+    "sales": 744.12
+  },
+  {
+    "country": "United Kingdom",
+    "sales": 528576.3
+  },
+  {
+    "country": "United States",
+    "sales": 2297200.86
+  },
+  {
+    "country": "Uruguay",
+    "sales": 9712.54
+  },
+  {
+    "country": "Uzbekistan",
+    "sales": 7329.87
+  },
+  {
+    "country": "Venezuela",
+    "sales": 26587.83
+  },
+  {
+    "country": "Vietnam",
+    "sales": 65800.2
+  },
+  {
+    "country": "Yemen",
+    "sales": 2465.71
+  },
+  {
+    "country": "Zambia",
+    "sales": 26035.5
+  },
+  {
+    "country": "Zimbabwe",
+    "sales": 3765.11
+  }
+]

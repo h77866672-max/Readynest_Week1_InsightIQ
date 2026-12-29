@@ -14,6 +14,6 @@ Then open `http://localhost:8000/deploy/`.
 
 For Render, create a **Static Site** from this repository's `main` branch and
 set **Root Directory** to `deploy`, leave **Build Command** blank, and set
-**Publish Directory** to `.`. The current HTML/CSS version is a static dashboard
-layout; its displayed metrics and chart values are illustrative and its filter
-controls are not connected to the dataset.
+**Publish Directory** to `.`. The country map is an interactive choropleth
+colored by sales aggregated from the cleaned dataset. Other dashboard metrics
+and charts are illustrative, and the filter controls are not connected to data.

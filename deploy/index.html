@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>InsightIQ | Sales Analytics Dashboard</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="map.css">
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js" defer></script>
+  <script src="map.js" defer></script>
 </head>
 <body>
   <main class="dashboard">
@@ -53,13 +56,9 @@
           </article>
           <article class="panel chart map-card">
             <h3>Sales by Country</h3>
-            <div class="world-map">
-              <div class="continent north-america"></div><div class="continent south-america"></div>
-              <div class="continent europe"></div><div class="continent africa"></div>
-              <div class="continent asia"></div><div class="continent australia"></div>
-              <span class="map-tag tag-us">United States</span><span class="map-tag tag-eu">Europe</span><span class="map-tag tag-asia">Asia</span>
-            </div>
-            <div class="map-legend"><i></i> Sales intensity <span>Low</span><b></b><span>High</span></div>
+            <p class="map-subtitle">Sales by country · all years · Natural Earth boundaries</p>
+            <div class="world-map" id="world-map" role="img" aria-label="World map shaded by total sales per country"></div>
+            <p class="map-status" id="map-status" role="status" aria-live="polite">Loading country sales…</p>
           </article>
         </div>
 
