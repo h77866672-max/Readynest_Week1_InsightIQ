@@ -78,4 +78,4 @@ Phase 6| Report preparation and GitHub submission
 
 9. Expected Outcome
 
-InsightIQ provides a structured analysis of Global Superstore sales data. The browser dashboard includes a country-level choropleth shaded by sales aggregated from the cleaned dataset (147 countries; total sales $12,642,501.91). Other browser-dashboard metrics and charts are illustrative, and its filter controls are not connected to the dataset. The Power BI dashboard remains a separate deliverable.
+InsightIQ provides a structured analysis of Global Superstore sales data. The browser dashboard includes Segment, Year, Region and Category slicers that update its KPIs, charts and country-level sales choropleth from cleaned-dataset aggregates (147 countries; total sales 12,642,501.91). The Power BI dashboard remains a separate deliverable.

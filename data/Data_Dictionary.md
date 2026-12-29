@@ -53,12 +53,14 @@ Discount Band: Created by grouping discount values into the following ranges:
 
 3. Dashboard Map Summary
 
-The browser dashboard's Sales by Country choropleth groups cleaned dataset rows
-by Country and sums Sales. Countries are shaded by aggregated sales, and
-hovering over a country displays its sales value. The map covers 147 countries
-and its totals reconcile to $12,642,501.91. These precomputed aggregates are
-stored in `deploy/country_sales.json`; the map is not connected to the
-dashboard filters.
+The browser dashboard aggregates cleaned dataset rows for its KPIs and charts.
+The Segment, Year, Region, and Category slicers update the KPIs, monthly trend,
+category/region/segment/discount/product charts, and country map. The map groups
+by Country and sums Sales for the current selection; hovering over a country
+displays its filtered sales. The full-data map covers 147 countries, and its
+sales total reconciles to 12,642,501.91. The compact aggregate data is stored in
+`deploy/dashboard_data.json` and can be regenerated with
+`scripts/build_dashboard_data.py`.
 
 4. Data Quality Notes
 

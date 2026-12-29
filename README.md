@@ -101,14 +101,16 @@ dimensions.
 
 **Live dashboard:** [readynest-week1-insightiq.onrender.com](https://readynest-week1-insightiq.onrender.com/)
 
-The static site in `deploy/` includes an interactive Plotly.js choropleth
-colored by country sales. Hover over a country to see its aggregated sales.
-Country totals are precomputed from the cleaned dataset and stored in
-[`deploy/country_sales.json`](deploy/country_sales.json).
+The static site in `deploy/` includes four working slicers: Segment, Year,
+Region, and Category. Changing a slicer updates the KPI cards, monthly sales
+trend, country map, and product/category/region/segment/discount charts. The
+country choropleth is interactive; hover over a country to see its filtered
+sales.
 
-**Important:** the country choropleth is data-driven. Other dashboard metrics
-and charts are illustrative, and the visible filter controls are not connected
-to the underlying data.
+The browser loads aggregated data from
+[`deploy/dashboard_data.json`](deploy/dashboard_data.json). Regenerate it from
+the cleaned dataset with [`scripts/build_dashboard_data.py`](scripts/build_dashboard_data.py)
+after changing the source data. The export contains no customer or order IDs.
 
 ## 🗃️ Project structure
 
@@ -123,7 +125,6 @@ to the underlying data.
 │   │   └── superstore_dataset2011-2015.csv
 │   └── Data_Dictionary.md
 ├── deploy/
-│   ├── country_sales.json
 │   ├── index.html
 │   ├── map.css
 │   ├── map.js
@@ -135,6 +136,8 @@ to the underlying data.
 │   ├── dataset_missing_values_and_statistics.csv
 │   ├── InsightIQ_planning.md
 │   └── InsightIQ_Project_Report.pdf
+├── scripts/
+│   └── build_dashboard_data.py
 └── README.md
 ```
 
@@ -148,6 +151,12 @@ python -m http.server 8000
 
 Then open `http://localhost:8000/deploy/` in a browser. The map uses Plotly.js
 from a CDN, so an internet connection is needed to load the plotting library.
+If you update the cleaned dataset, regenerate the dashboard's aggregate JSON
+before starting the server:
+
+```powershell
+python scripts/build_dashboard_data.py
+```
 
 ## ☁️ Deploy on Render
 
@@ -172,6 +181,5 @@ Create a **Static Site** connected to the repository's `main` branch and set:
 
 This project turns a large transactional dataset into documented cleaning
 outputs, descriptive summaries, exploratory analysis, and a shareable dashboard.
-The notebook results provide the basis for the reported business insights; the
-dashboard documentation also identifies which elements are illustrative so
-they are not mistaken for live analysis.
+The browser dashboard's slicers now update its KPIs, charts, and country map
+using aggregates derived from the cleaned data.
