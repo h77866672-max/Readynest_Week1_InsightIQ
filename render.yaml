@@ -1,6 +1,0 @@
-services:
-  - type: web
-    name: insightiq-sales-dashboard
-    runtime: static
-    buildCommand: mkdir -p site/data/cleaned && cp dashboard/index.html dashboard/style.css dashboard/app.js site/ && cp data/cleaned/superstore_cleaned.csv site/data/cleaned/superstore_cleaned.csv
-    staticPublishPath: ./site
