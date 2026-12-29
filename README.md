@@ -3,17 +3,17 @@ It is a end-to-end ecommerce project built using Python, Pandas and PowerBI used
 
 ## HTML sales dashboard
 
-The browser dashboard is in `dashboard/`. From this project folder, run:
+The static dashboard files are in `deploy/`. To preview them locally from this
+project folder, run:
 
 ```powershell
 python -m http.server 8000
 ```
 
-Then open `http://localhost:8000/dashboard/`. It reads the cleaned dataset from
-`data/cleaned/superstore_cleaned.csv`; use the dashboard filters to explore the
-sales, profit, customer, product, region, and discount summaries. If opening the
-HTML file directly, use **Choose cleaned CSV** and select that cleaned dataset.
+Then open `http://localhost:8000/deploy/`.
 
-The root `render.yaml` defines a Render Static Site. Connect this repository to
-Render and deploy the Blueprint; its build step publishes only the dashboard
-assets and cleaned dataset.
+For Render, create a **Static Site** from this repository's `main` branch and
+set **Root Directory** to `deploy`, leave **Build Command** blank, and set
+**Publish Directory** to `.`. The current HTML/CSS version is a static dashboard
+layout; its displayed metrics and chart values are illustrative and its filter
+controls are not connected to the dataset.

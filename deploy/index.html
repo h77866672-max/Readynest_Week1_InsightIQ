@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InsightIQ | Sales Analytics Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="dashboard">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark"><span></span><span></span><span></span></div>
+        <div><h1>InsightIQ</h1><p>Sales Analytics Dashboard</p><small>Made by Himanshu</small></div>
+      </div>
+      <div class="filters" aria-label="Dashboard filters">
+        <label>Segment<select><option>All</option><option>Consumer</option><option>Corporate</option><option>Home Office</option></select></label>
+        <label>Year<select><option>All</option><option>2011</option><option>2012</option><option>2013</option><option>2014</option></select></label>
+        <label>Region<select><option>All</option><option>Central</option><option>East</option><option>South</option><option>West</option></select></label>
+        <label>Category<select><option>All</option><option>Furniture</option><option>Office Supplies</option><option>Technology</option></select></label>
+      </div>
+    </header>
+
+    <section class="content-grid">
+      <aside class="insights panel">
+        <h2>KEY BUSINESS INSIGHTS</h2>
+        <ul>
+          <li><b>Category Performance:</b> Technology contributes the highest sales among the three product categories.</li>
+          <li><b>Regional Performance:</b> Central is the leading region by sales.</li>
+          <li><b>Discount Impact:</b> Higher discount bands are associated with lower profitability, with negative profit margins above 20% discount.</li>
+          <li><b>Customer Segment:</b> Consumer, Corporate and Home Office segments contribute to overall sales.</li>
+          <li><b>Business Opportunity:</b> Review high-discount transactions and identify opportunities to improve profit margins.</li>
+        </ul>
+      </aside>
+
+      <section class="main-area">
+        <div class="kpis">
+          <article class="kpi panel"><span>Total Orders</span><strong>25,035</strong></article>
+          <article class="kpi panel"><span>Total Customers</span><strong>1,590</strong></article>
+          <article class="kpi panel"><span>Total Sales</span><strong>12.64M</strong></article>
+          <article class="kpi panel"><span>Total Profit</span><strong>1.47M</strong></article>
+        </div>
+
+        <div class="middle-grid">
+          <article class="panel chart trend">
+            <h3>Monthly Sales Trend</h3>
+            <svg viewBox="0 0 680 190" role="img" aria-label="Monthly sales trend line chart">
+              <g class="grid-lines"><path d="M45 25H665 M45 70H665 M45 115H665 M45 160H665"/></g>
+              <g class="axis-labels"><text x="5" y="29">0.6M</text><text x="5" y="74">0.4M</text><text x="5" y="119">0.2M</text><text x="45" y="181">Jan 2011</text><text x="190" y="181">Jul 2011</text><text x="335" y="181">Jan 2012</text><text x="480" y="181">Jul 2012</text><text x="610" y="181">Jan 2013</text></g>
+              <path class="trend-area" d="M45 139 L72 130 95 134 120 116 145 123 168 103 190 112 215 91 238 105 260 89 284 101 308 79 332 94 356 83 380 98 404 75 428 88 452 61 476 77 500 57 524 75 548 48 572 61 596 37 620 49 644 21 665 40 L665 160 L45 160Z"/>
+              <path class="trend-line" d="M45 139 L72 130 95 134 120 116 145 123 168 103 190 112 215 91 238 105 260 89 284 101 308 79 332 94 356 83 380 98 404 75 428 88 452 61 476 77 500 57 524 75 548 48 572 61 596 37 620 49 644 21 665 40"/>
+            </svg>
+          </article>
+          <article class="panel chart map-card">
+            <h3>Sales by Country</h3>
+            <div class="world-map">
+              <div class="continent north-america"></div><div class="continent south-america"></div>
+              <div class="continent europe"></div><div class="continent africa"></div>
+              <div class="continent asia"></div><div class="continent australia"></div>
+              <span class="map-tag tag-us">United States</span><span class="map-tag tag-eu">Europe</span><span class="map-tag tag-asia">Asia</span>
+            </div>
+            <div class="map-legend"><i></i> Sales intensity <span>Low</span><b></b><span>High</span></div>
+          </article>
+        </div>
+
+        <div class="charts-row row-three">
+          <article class="panel chart">
+            <h3>Sales by Category</h3>
+            <div class="bar-chart category-bars">
+              <div class="bar-row"><label>Technology</label><div class="bar-track"><i style="width:100%"></i></div><b>4.7M</b></div>
+              <div class="bar-row"><label>Furniture</label><div class="bar-track"><i style="width:87%"></i></div><b>4.1M</b></div>
+              <div class="bar-row"><label>Office Supplies</label><div class="bar-track"><i style="width:81%"></i></div><b>3.8M</b></div>
+            </div>
+          </article>
+          <article class="panel chart">
+            <h3>Sales by Region</h3>
+            <div class="bar-chart region-bars">
+              <div class="bar-row"><label>Central</label><div class="bar-track"><i style="width:100%"></i></div><b>2.8M</b></div>
+              <div class="bar-row"><label>South</label><div class="bar-track"><i style="width:74%"></i></div><b>1.6M</b></div>
+              <div class="bar-row"><label>East</label><div class="bar-track"><i style="width:69%"></i></div><b>1.5M</b></div>
+              <div class="bar-row"><label>West</label><div class="bar-track"><i style="width:66%"></i></div><b>1.4M</b></div>
+            </div>
+          </article>
+          <article class="panel chart">
+            <h3>Profit by Category</h3>
+            <div class="column-chart">
+              <div class="column-wrap"><b>0.51M</b><i style="height:90%"></i><span>Technology</span></div>
+              <div class="column-wrap"><b>0.30M</b><i style="height:65%"></i><span>Office Supplies</span></div>
+              <div class="column-wrap"><b>0.18M</b><i style="height:39%"></i><span>Furniture</span></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="charts-row row-bottom">
+          <article class="panel chart">
+            <h3>Sales by Segment</h3>
+            <div class="donut-area">
+              <div class="donut"><div class="donut-hole"><strong>12.64M</strong></div></div>
+              <ul class="legend"><li><i class="blue"></i>Consumer <b>7.1M</b></li><li><i class="navy"></i>Corporate <b>3.8M</b></li><li><i class="orange"></i>Home Office <b>1.7M</b></li></ul>
+            </div>
+          </article>
+          <article class="panel chart">
+            <h3>Profit by Discount Band</h3>
+            <div class="discount-chart">
+              <div><i style="height:92%"></i><span>0%</span></div><div><i style="height:23%"></i><span>1–10%</span></div><div><i style="height:18%"></i><span>11–20%</span></div><div><i class="negative" style="height:7%"></i><span>21–30%</span></div><div><i class="negative" style="height:12%"></i><span>31–40%</span></div><div><i class="negative" style="height:16%"></i><span>41–50%</span></div>
+            </div>
+          </article>
+          <article class="panel chart">
+            <h3>Top Products by Sales</h3>
+            <div class="bar-chart products">
+              <div class="bar-row"><label>Canon imageCLASS 2200</label><div class="bar-track"><i style="width:100%"></i></div></div>
+              <div class="bar-row"><label>Fellowes PB500</label><div class="bar-track"><i style="width:91%"></i></div></div>
+              <div class="bar-row"><label>HON 5400 Series</label><div class="bar-track"><i style="width:84%"></i></div></div>
+              <div class="bar-row"><label>GBC DocuBind</label><div class="bar-track"><i style="width:78%"></i></div></div>
+              <div class="bar-row"><label>HP Designjet</label><div class="bar-track"><i style="width:72%"></i></div></div>
+              <div class="bar-row"><label>Samsung Printer</label><div class="bar-track"><i style="width:66%"></i></div></div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </section>
+    <footer>InsightIQ · Global Superstore Sales Analytics <span>Interactive dashboard layout concept</span></footer>
+  </main>
+</body>
+</html>
